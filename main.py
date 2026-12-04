@@ -13,7 +13,7 @@ faq = {
 def mostrar_catalogo():
     print("=== CATÁLOGO DA LOJA ===")
     for item in catalogo:
-        print(item["nome"], "- R$", item["preco"])
+        print(f"{item['nome']} - R$ {item['preco']:.2f}")
 
 def responder_faq(pergunta):
     pergunta = pergunta.lower()
