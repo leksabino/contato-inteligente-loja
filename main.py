@@ -20,8 +20,23 @@ def responder_faq(pergunta):
     if pergunta in faq:
         print(faq[pergunta])
     else:
-        print("Vou passar você para um atendente humano.")
+        print("Bot: Vou passar você para um atendente humano. Um momento, por favor.")
 
-mostrar_catalogo()
+print("Olá! Sou o contato inteligente da loja.")
+print("Digite: catálogo, horario, entrega, troca ou sair")
 print("")
-responder_faq("horario")
+
+while True:
+    pergunta = input("Você: ").lower()
+    print("")
+
+    if pergunta == "sair":
+        print("Bot: Obrigado! Até mais!")
+        break
+    elif pergunta == "catalogo":
+        mostrar_catalogo()
+    elif pergunta in faq:
+        print("Bot:", faq[pergunta])
+    else:
+        print("Bot: Vou passar você para um atendente humano. Um momento, por favor.")
+    print("")
